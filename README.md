@@ -10,6 +10,12 @@
 | **Thursday** | Operating Systems | OOPS | Computer Networks | **Lunch Break** | OOPS Lab | OOPS Lab | Seminar |
 | **Friday** | Environmental Studies | Operating Systems | Mathematics | **Lunch Break** | Data Structures | Project Work | Project Work |
 
+
+## Technologies Used
+- HTML5
+- Basic CSS (for styling)
+
+  
 ## Subjects
 
 - Mathematics
@@ -29,3 +35,12 @@
 - Sports
 - Seminar
 - Project Work
+
+  ## Purpose
+This project was created to practice HTML table concepts such as:
+- `table`
+- `tr`
+- `td`
+- `th`
+- `rowspan`
+- `colspan`
